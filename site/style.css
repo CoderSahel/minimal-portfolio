@@ -30,6 +30,29 @@ h1 { grid-column: 1 / -1; font-size: 18px; font-weight: 400; color: var(--soft);
 .js .panel.on { visibility: visible; opacity: 1; }
 .lead { font-weight: 700; }
 
+/* Line drawings: grey and ink, with one orange part each. */
+svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.scene { width: 100%; max-width: 330px; margin-bottom: 14px; }
+.scene text { fill: var(--soft); stroke: none; font-size: 11.5px; }
+.scene .w { fill: #fff; }
+.scene .dot { fill: var(--hot); stroke: none; transform: translateX(278px); }
+.scene .slide, .scene .draw { stroke: var(--hot); stroke-width: 2; }
+.scene .draw { stroke-dasharray: 1; }
+.scene .joints, .f { fill: currentColor; stroke: none; }
+.on .dot { animation: travel 2.4s ease-in-out .2s backwards; }
+.on .slide { animation: arrive .7s var(--ease) .5s backwards; }
+.on .draw { animation: draw 1s ease-in-out .3s backwards; }
+@keyframes travel { 0% { transform: none; } 26%, 36% { transform: translateX(96px); } 60%, 70% { transform: translateX(188px); } }
+@keyframes arrive { from { transform: translateY(26px); opacity: 0; } }
+@keyframes draw { from { stroke-dashoffset: 1; opacity: 0; } 5% { opacity: 1; } }
+
+.sketch { width: 92px; margin-top: 14px; color: #a8a8a8; transition: color .25s; }
+.sketch .o { stroke: currentColor; transition: color .25s; }
+.projects li:hover .sketch, .title:focus-within .sketch { color: var(--ink); }
+.projects li:hover .sketch .o, .title:focus-within .sketch .o { color: var(--hot); stroke: currentColor; }
+.sketch .f, .projects li:hover .sketch .f, .title:focus-within .sketch .f { stroke: none; }
+@media (hover: none) { .sketch { color: var(--ink); } .sketch .o { color: var(--hot); stroke: currentColor; } }
+
 section { padding: 56px 0 64px; border-top: 1px solid var(--line); }
 .row { display: grid; grid-template-columns: 1fr 4.4fr; gap: 24px 40px; }
 h2, h3 { font-size: 16px; font-weight: 700; line-height: 1.55; }
@@ -62,6 +85,9 @@ dt { font-weight: 700; }
 .mail { font-size: clamp(22px, 3.2vw, 36px); font-weight: 600; line-height: 1.2; letter-spacing: -.02em; text-decoration: none; }
 #contact p { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 18px; }
 
+.copy { min-width: 6em; text-align: left; text-decoration: underline 1px #aaa; text-underline-offset: .25em; }
+.copy:hover { text-decoration: underline 2px var(--hot); }
+
 @media (max-width: 900px) {
   .hero, .row, .projects li, .list > li { grid-template-columns: 1fr; }
   .ranks { grid-template-columns: 1fr 1fr; }
@@ -72,4 +98,4 @@ dt { font-weight: 700; }
   .word { font-size: 10.6vw; }
   .mail { font-size: 6vw; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }

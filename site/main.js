@@ -22,3 +22,14 @@ for (const word of words) {
 for (const control of document.querySelectorAll('[data-show]')) {
   control.addEventListener('click', () => { filter(control.dataset.show) })
 }
+
+const copy = document.querySelector('.copy')
+copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('sahel22.vis@gmail.com')
+    copy.textContent = 'Copied'
+  } catch {
+    copy.textContent = 'Copy failed'
+  }
+  setTimeout(() => { copy.textContent = 'Copy email' }, 2000)
+})
