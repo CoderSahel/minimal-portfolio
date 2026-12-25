@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahel Bej, Spring Boot, Flutter and AI</title>
+  <meta name="description" content="Sahel Bej is a software developer in Kolkata who specialises in Spring Boot, Flutter and AI integration.">
+  <meta property="og:title" content="Sahel Bej, Spring Boot, Flutter and AI">
+  <meta property="og:description" content="Backends, mobile apps and AI integration.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='white'/%3E%3Crect x='4' y='6' width='24' height='5' fill='%23ff5a1f'/%3E%3Crect x='4' y='14' width='14' height='5'/%3E%3Crect x='4' y='22' width='9' height='5'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a href="#top">Sahel Bej</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#recognition" class="wide">Recognition</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main id="main">
+    <div class="hero" id="top">
+      <h1>I'm Sahel Bej, a software developer at Ericsson. I specialise in</h1>
+      <div class="words">
+      <button type="button" class="word" data-kind="spring" aria-controls="p-spring" aria-expanded="true"><span>Spring Boot</span></button>
+      <button type="button" class="word" data-kind="flutter" aria-controls="p-flutter" aria-expanded="false"><span>Flutter</span></button>
+      <button type="button" class="word" data-kind="ai" aria-controls="p-ai" aria-expanded="false"><span>AI integration</span></button>
+      </div>
+      <div class="panels">
+      <div class="panel on" id="p-spring">
+        <p class="lead">Secure backends in Java.</p>
+        <p>REST APIs, sign-in with Spring Security and JWT, SQL databases through JPA, scheduled jobs, email and Excel reports.</p>
+        <p>Proof: <a href="https://github.com/CoderSahel/MoneyManager">Money Manager</a><br><a class="show" href="#work" data-show="spring">Show Spring Boot work</a></p>
+      </div>
+      <div class="panel" id="p-flutter">
+        <p class="lead">Android and iOS apps from one codebase.</p>
+        <p>Responsive interfaces, real-time chat and voice calls, push notifications, deep links, several languages and offline storage.</p>
+        <p>Proof: a <a href="https://play.google.com/store/apps/details?id=com.saamay.user">published app</a> and <a href="https://github.com/CoderSahel/Task-app">Task App</a><br><a class="show" href="#work" data-show="flutter">Show Flutter work</a></p>
+      </div>
+      <div class="panel" id="p-ai">
+        <p class="lead">Trained models, connected to real products.</p>
+        <p>Deep learning in PyTorch, detection from cameras and sensors, and results sent to web apps, maps and phones.</p>
+        <p>Proof: <a href="https://github.com/CoderSahel/Intrusion-Detection">Intrusion Detection</a> and <a href="#research">three papers</a><br><a class="show" href="#work" data-show="ai">Show AI work</a></p>
+      </div>
+      </div>
+    </div>
+
+    <section id="work" class="row">
+      <h2>Work</h2>
+      <div>
+        <div class="filter" role="group" aria-label="Filter projects">
+          <button type="button" data-show="all" aria-pressed="true">All</button>
+          <button type="button" data-show="spring" aria-pressed="false">Spring Boot</button>
+          <button type="button" data-show="flutter" aria-pressed="false">Flutter</button>
+          <button type="button" data-show="ai" aria-pressed="false">AI</button>
+          <button type="button" data-show="web" aria-pressed="false">Web</button>
+        </div>
+      <ul class="projects">
+        <li data-kind="spring"><h3><a href="https://github.com/CoderSahel/MoneyManager">Money Manager</a></h3><div><p>A personal finance backend. It tracks income and expenses by category, with a dashboard and filters, exports to Excel, sends reports and daily reminders by email, and protects accounts with JWT sign-in and email activation.</p></div><p class="note"><b>Spring Boot</b> 2025. Java, Spring Security, JWT, JPA, SQL, Maven</p></li>
+        <li data-kind="flutter"><h3><a href="https://github.com/CoderSahel/Task-app">Task App</a></h3><div><p>A task manager for Android and iOS. Create, categorise and prioritise tasks, set deadlines and keep working offline.</p></div><p class="note"><b>Flutter</b> 2025. Dart, SQLite, Provider</p></li>
+        <li data-kind="ai"><h3><a href="https://github.com/CoderSahel/Intrusion-Detection">Intrusion Detection</a></h3><div><p>Tracks people in border areas through CCTV, shows them on a web map and sends detailed alerts to phones, with a 98.7% detection rate. Built for a DRDO problem statement at Smart India Hackathon 2023.</p></div><p class="note"><b>AI integration</b> 2023. Python, Flask, Java, PyTorch, OpenCV, Firebase</p></li>
+        <li data-kind="ai"><h3><a href="https://github.com/CoderSahel/AI-Enabled-Choreography">AI-Enabled Choreography</a></h3><div><p>Learns from motion capture and generates new dance sequences, keeping the human form intact in 97% of them. Developed for a Google Summer of Code evaluation.</p></div><p class="note"><b>AI</b> 2024. Python, PyTorch, LSTM variational autoencoder</p></li>
+        <li data-kind="ai"><h3><a href="https://github.com/CoderSahel/Skeletal-based-action-Recognition">Skeletal Action Recognition</a></h3><div><p>Recognises what a person is doing from their body landmarks, with 97.3% accuracy.</p></div><p class="note"><b>AI</b> 2023. Python, PyTorch, TensorFlow, MediaPipe, OpenCV</p></li>
+        <li data-kind="web"><h3><a href="https://github.com/CoderSahel/Braillification">Braillification</a></h3><div><p>Turns PDFs into Braille and audio that visually impaired readers can download. A team project for Google Solution Challenge 2023.</p></div><p class="note"><b>Web</b> 2023. Python, Flask, GCP</p></li>
+        <li data-kind="web"><h3><a href="https://github.com/CoderSahel/Fintrust-Website">Fintrust</a></h3><div><p>A lending platform where small businesses request loans and people fund them directly, using blockchain. A team project from Hack4Bengal.</p></div><p class="note"><b>Web</b> 2023. React, Firebase, Flow blockchain</p></li>
+        <li data-kind="ai web"><h3>Smaller projects</h3><div><p><a href="https://github.com/CoderSahel/yolov4-object-detection">Object detection with YOLOv4</a> and <a href="https://github.com/CoderSahel/Tic-Tac-Toe">Tic-Tac-Toe</a> for the web.</p></div><p class="note">Python and JavaScript</p></li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="row">
+      <h2>Experience</h2>
+      <ul class="list">
+        <li><h3>Ericsson</h3><div><p><b>Software Developer</b></p><p>I work on Ericsson Dynamic Activation, the platform telecom operators use to switch on mobile and fixed services automatically.</p></div><p class="note">Current role</p></li>
+        <li><h3>DOTIDEA Infotech</h3><div><p><b>Flutter App Development Intern</b></p><ul class="points"><li>Designed and built responsive interfaces for a <a href="https://play.google.com/store/apps/details?id=com.saamay.user">published app</a>.</li><li>Connected the app to its backend through REST APIs.</li><li>Added real-time chat and voice calls with the Agora SDK, CallKit and Firebase Messaging.</li><li>Added deep links, push notifications and support for several languages.</li></ul></div><p class="note">March to June 2025. Remote</p></li>
+      </ul>
+    </section>
+
+    <section id="recognition" class="row">
+      <h2>Recognition</h2>
+      <ul class="ranks">
+        <li class="top"><b>National finalist</b><strong>Smart India Hackathon 2022</strong><span>Grand Finale, with the drone project Alokh Vision</span></li>
+        <li><b>1st</b><strong>Smart India Hackathon 2023</strong><span>Of 90+ teams, selection round</span></li>
+        <li><b>3rd</b><strong>Scintilla exhibition 2022</strong><span>Of 30+ teams</span></li>
+        <li><b>4th</b><strong>Google Solution Challenge 2023</strong><span>Of 50+ teams, college round</span></li>
+        <li><b>6th</b><strong>Kavach 2023</strong><span>Of 70+ teams, college round</span></li>
+      </ul>
+    </section>
+
+    <section id="research" class="row">
+      <h2>Research</h2>
+      <ul class="list">
+        <li><h3><a href="https://doi.org/10.1007/978-981-96-6534-1_8">Safe-Steer</a></h3><div><p><b>A Real-time IoT-based System for Driver Profiling Using Deep Learning</b></p><p>Spots drowsiness and fatigue from facial landmarks, and aggressive braking and cornering from a motion sensor on a Raspberry Pi.</p></div><p class="note">Springer, 2025</p></li>
+        <li><h3><a href="https://doi.org/10.1109/APSIT58554.2023.10201720">SmartPave</a></h3><div><p><b>An Advanced IoT-Based System for Real-Time Pothole Detection, Tracking, and Maintenance</b></p><p>Combines object detection with ultrasonic sensors, so road repairs can be decided faster.</p></div><p class="note">IEEE, APSIT 2023. First author, 11 citations</p></li>
+        <li><h3><a href="https://scholar.google.com/citations?user=Alg7PwgAAAAJ">Alokh Vision</a></h3><div><p><b>A Deep Learning Based Automatic Drone Detection Approach for Cross Border Surveillance</b></p><p>Detects drones to help prevent attacks across borders. See the <a href="https://github.com/CoderSahel/Drone-Detection-System">project on GitHub</a>.</p></div><p class="note">Conference paper, 2023</p></li>
+      </ul>
+    </section>
+
+    <section id="tools" class="row">
+      <h2>All skills</h2>
+      <dl>
+        <dt>Languages</dt><dd>Java, Dart, Python, C++, JavaScript, SQL, Bash, HTML, CSS</dd>
+        <dt>Frameworks</dt><dd>Spring Boot, Flutter, PyTorch, TensorFlow, Flask, React, Node.js, OpenCV, MediaPipe</dd>
+        <dt>Data</dt><dd>PostgreSQL, MySQL, SQLite, Firebase</dd>
+        <dt>Platforms</dt><dd>Linux, Windows, Docker, Git, AWS, GCP, Raspberry Pi</dd>
+        <dt>People</dt><dd>Leadership, event management, writing, public speaking</dd>
+      </dl>
+    </section>
+
+    <section id="community" class="row">
+      <h2>Community</h2>
+      <ul class="list">
+        <li><h3>AI/ML Lead</h3><p>Ran online and in-person machine learning bootcamps for more than 100 students.</p><p class="note">Coding Club TINT, from September 2023</p></li>
+        <li><h3>Speaker</h3><p>Gave a talk on machine learning to more than 50 students.</p><p class="note">TINT ACM Student Chapter</p></li>
+        <li><h3>Volunteer</h3><p>Managed registration for more than 50 authors and helped coordinate the event.</p><p class="note">ICDAI conference, May 2023</p></li>
+      </ul>
+    </section>
+
+    <section id="events" class="row">
+      <h2>Events</h2>
+      <dl>
+        <dt>2024</dt><dd>SIT ICOE Hackathon, Hack-O-Nova 2.0</dd>
+        <dt>2023</dt><dd>Smart India Hackathon, Hack4Bengal, SBH hackathon, Kavach, Google Solution Challenge, APSIT conference (presenter), ICDAI conference (volunteer), TINT ACM dev talk (speaker)</dd>
+        <dt>2022</dt><dd>Smart India Hackathon Grand Finale (finalist), Smart India Hackathon internal round, Scintilla exhibition (3rd place), Tech-a-Thon, CodeHunt 3.0, AR and VR workshop</dd>
+      </dl>
+    </section>
+
+    <section id="education" class="row">
+      <h2>Education</h2>
+      <ul class="list">
+        <li><h3>Techno International New Town</h3><div><p><b>B.Tech, Information Technology</b></p><p>GPA 7.46. Courses included operating systems, data structures, analysis of algorithms, artificial intelligence, machine learning, networking and databases.</p></div><p class="note">2021 to 2025. Kolkata</p></li>
+        <li><h3>Dreamland School</h3><div><p>Higher secondary education.</p></div><p class="note">2019 to 2021</p></li>
+        <li><h3>Vision International School</h3><div><p>Secondary education.</p></div><p class="note">2014 to 2019</p></li>
+      </ul>
+    </section>
+
+    <section id="certificates" class="row">
+      <h2>Certificates</h2>
+      <ul class="list">
+        <li><h3><a href="https://www.udemy.com/certificate/UC-e6944654-188a-43a4-8843-aca87a37d194/">PyTorch for Deep Learning</a></h3><div><p>Building and training neural networks with PyTorch.</p></div><p class="note">Udemy, April 2024</p></li>
+        <li><h3><a href="https://www.udemy.com/certificate/UC-97188285-e2c8-4e98-aad8-d9b1ae9b9625/">Project Development Using Java</a></h3><div><p>Advanced object-oriented programming in Java.</p></div><p class="note">Udemy, April 2024</p></li>
+        <li><h3><a href="https://coursera.org/share/336d98e2bb69cd29527db82ccf47855e">Web Design for Everybody</a></h3><div><p>Front-end basics, including working with the DOM.</p></div><p class="note">Coursera, May 2023</p></li>
+        <li><h3>Getting Started with Julia</h3><div><p>An introduction to the Julia language.</p></div><p class="note">Julia Academy</p></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="row">
+      <h2>Contact</h2>
+      <div>
+      <a class="mail" href="mailto:sahel22.vis@gmail.com">sahel22.vis@gmail.com</a>
+      <p><a href="https://www.linkedin.com/in/sahel-bej/">LinkedIn</a> <a href="https://github.com/CoderSahel">GitHub</a> <a href="https://scholar.google.com/citations?user=Alg7PwgAAAAJ">Google Scholar</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
