@@ -1,4 +1,4 @@
-# Sahel Bej, portfolio
+# Minimal Portfolio
 
 **Live site: [sahel-portfolio.onrender.com](https://sahel-portfolio.onrender.com)**
 
